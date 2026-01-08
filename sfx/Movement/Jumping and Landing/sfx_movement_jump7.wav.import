@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cm5b2i131b3x4"
+path="res://.godot/imported/sfx_movement_jump7.wav-0fce07e2a4ebcc8e34c8f72137f69655.sample"
+
+[deps]
+
+source_file="res://sfx/Movement/Jumping and Landing/sfx_movement_jump7.wav"
+dest_files=["res://.godot/imported/sfx_movement_jump7.wav-0fce07e2a4ebcc8e34c8f72137f69655.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

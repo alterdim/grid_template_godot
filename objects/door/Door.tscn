@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://boapusu8dhcuk"]
+
+[ext_resource type="Script" uid="uid://d0qgn7tvsea0i" path="res://objects/door/Door.gd" id="1_0i0ho"]
+[ext_resource type="Texture2D" uid="uid://dslkdkysn6ht7" path="res://spr/tileset.png" id="2_y765d"]
+[ext_resource type="AudioStream" uid="uid://0h4ix1vo837h" path="res://sfx/General Sounds/Simple Damage Sounds/sfx_damage_hit2.wav" id="3_1s33y"]
+
+[node name="Door" type="Node2D"]
+script = ExtResource("1_0i0ho")
+metadata/_custom_type_script = "uid://d0ddya524cle7"
+
+[node name="Visual" type="Sprite2D" parent="."]
+position = Vector2(4, 4)
+texture = ExtResource("2_y765d")
+region_enabled = true
+region_rect = Rect2(16, 0, 8, 8)
+
+[node name="SFX" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_1s33y")

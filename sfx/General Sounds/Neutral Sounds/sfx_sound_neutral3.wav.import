@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cgnyy2313kioj"
+path="res://.godot/imported/sfx_sound_neutral3.wav-cb7317f4123f80384b4cf8c4fd88ba89.sample"
+
+[deps]
+
+source_file="res://sfx/General Sounds/Neutral Sounds/sfx_sound_neutral3.wav"
+dest_files=["res://.godot/imported/sfx_sound_neutral3.wav-cb7317f4123f80384b4cf8c4fd88ba89.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

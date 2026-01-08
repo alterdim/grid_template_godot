@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dkvwpn17soiai"
+path="res://.godot/imported/sfx_sounds_button10.wav-d4549b0b41951bcda3d73cdb87ccb371.sample"
+
+[deps]
+
+source_file="res://sfx/General Sounds/Buttons/sfx_sounds_button10.wav"
+dest_files=["res://.godot/imported/sfx_sounds_button10.wav-d4549b0b41951bcda3d73cdb87ccb371.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c1s4shd7tf08d"
+path="res://.godot/imported/sfx_alarm_loop5.wav-a961085fa88e793c3cde1a5323750dde.sample"
+
+[deps]
+
+source_file="res://sfx/General Sounds/Alarms/Alarms/sfx_alarm_loop5.wav"
+dest_files=["res://.godot/imported/sfx_alarm_loop5.wav-a961085fa88e793c3cde1a5323750dde.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

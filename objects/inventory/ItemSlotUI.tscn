@@ -1,0 +1,32 @@
+[gd_scene load_steps=4 format=3 uid="uid://bto4p8pnl1hqi"]
+
+[ext_resource type="Script" uid="uid://dcrpnr2uf11as" path="res://objects/inventory/ItemSlotUI.gd" id="1_4ogut"]
+[ext_resource type="Texture2D" uid="uid://b7ni2isbd4sxp" path="res://spr/item/item_slot.png" id="1_eaqut"]
+[ext_resource type="Texture2D" uid="uid://oscuelvuuow1" path="res://spr/item/sword.png" id="1_t805b"]
+
+[node name="ItemSlot" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1840.0
+offset_bottom = -1000.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(3, 3)
+script = ExtResource("1_4ogut")
+
+[node name="BG" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+texture = ExtResource("1_eaqut")
+
+[node name="ItemSprite" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 7.0
+offset_bottom = 7.0
+texture = ExtResource("1_t805b")
+expand_mode = 1

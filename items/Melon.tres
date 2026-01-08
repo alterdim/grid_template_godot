@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=3 format=3 uid="uid://dalxumkaldmpt"]
+
+[ext_resource type="Script" uid="uid://cljxj7gnadk87" path="res://objects/item/ItemData.gd" id="1_yk5um"]
+[ext_resource type="Texture2D" uid="uid://hvpmtrnbf8e6" path="res://spr/item/melon.png" id="2_dhpy0"]
+
+[resource]
+script = ExtResource("1_yk5um")
+internal_name = "Melon"
+description = "A fruit."
+sprite = ExtResource("2_dhpy0")
+metadata/_custom_type_script = "uid://cljxj7gnadk87"

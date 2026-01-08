@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://nubpdakx6gtv"]
+
+[ext_resource type="Script" uid="uid://d184a5f3vmiln" path="res://fx/DamageNumber.gd" id="1_al6en"]
+
+[node name="DamageNumber" type="Label"]
+z_index = 3
+text = "10"
+script = ExtResource("1_al6en")

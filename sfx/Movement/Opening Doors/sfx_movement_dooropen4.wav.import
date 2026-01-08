@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c5sed4uq7o1ua"
+path="res://.godot/imported/sfx_movement_dooropen4.wav-396a931fcebb5f0808739f119a75a2be.sample"
+
+[deps]
+
+source_file="res://sfx/Movement/Opening Doors/sfx_movement_dooropen4.wav"
+dest_files=["res://.godot/imported/sfx_movement_dooropen4.wav-396a931fcebb5f0808739f119a75a2be.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

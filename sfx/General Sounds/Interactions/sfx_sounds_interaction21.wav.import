@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://etoqb7fff04r"
+path="res://.godot/imported/sfx_sounds_interaction21.wav-29d7c33907e0c1898623809ea9b06ca3.sample"
+
+[deps]
+
+source_file="res://sfx/General Sounds/Interactions/sfx_sounds_interaction21.wav"
+dest_files=["res://.godot/imported/sfx_sounds_interaction21.wav-29d7c33907e0c1898623809ea9b06ca3.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[gd_scene load_steps=2 format=3 uid="uid://cg07djbrq0r50"]
+
+[ext_resource type="Script" uid="uid://sfnp4gs725q7" path="res://objects/inventory/InventoryUI.gd" id="1_g4sp3"]
+
+[node name="InventoryUI" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_g4sp3")
+
+[node name="PanelContainer" type="PanelContainer" parent="."]
+layout_mode = 0
+offset_right = 200.0
+offset_bottom = 150.0
+
+[node name="GridContainer" type="GridContainer" parent="PanelContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_constants/h_separation = 16
+theme_override_constants/v_separation = 16
+columns = 5
